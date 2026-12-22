@@ -53,7 +53,7 @@ Aplicação web para ingestão, classificação e análise de e-mails institucio
 - Dashboard com indicadores e gráficos.
 - Classificação de e-mails, filtros e histórico.
 
-[🌐 Acessar demonstração](https://gestao-emails.vercel.app/)
+[🌐 Acessar demonstração](https://gestao-emails.vercel.app/) | [📂 Ver repositório no GitHub](https://github.com/vanessapereiracunha/GestaoEmails)
 
 ### 🤖 Sistema de Geração de Material Educacional com IA
 
