@@ -94,14 +94,6 @@ Projeto de pesquisa voltado à classificação de emoções em textos de redes s
 
 ---
 
-## 📊 Estatísticas do GitHub
-
-![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=vanessapereiracunha&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)
-
-![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=vanessapereiracunha&layout=compact&theme=tokyonight&hide_border=true)
-
-
-
 ---
 
 ![Animação de rodapé](https://capsule-render.vercel.app/api?type=waving&color=36BCF7&height=120&section=footer)
