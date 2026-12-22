@@ -100,7 +100,7 @@ Projeto de pesquisa voltado à classificação de emoções em textos de redes s
 
 ![Linguagens mais utilizadas](https://github-readme-stats.vercel.app/api/top-langs/?username=vanessapereiracunha&layout=compact&theme=tokyonight&hide_border=true)
 
-![Sequência de contribuições](https://streak-stats.demolab.com?user=vanessapereiracunha&theme=tokyonight&hide_border=true)
+
 
 ---
 
